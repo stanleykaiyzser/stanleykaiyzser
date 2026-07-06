@@ -2,7 +2,7 @@
 
 # Stanley Kaizer
 
-**Ciencia de Dados | Analytics Engineering | Power BI, SQL, Python, APIs e IA aplicada**
+**Data Science in progress | ML, automacao de dados, IA aplicada, SQL, Python e Power BI**
 
 <a href="https://www.linkedin.com/in/stanley-kaizer-61a92b198">LinkedIn</a>
 &nbsp;|&nbsp;
@@ -20,9 +20,13 @@
 
 ### Perfil
 
-Analista de Dados com foco em transformar problemas de negocio em bases analiticas, indicadores, automacoes e modelos de decisao.
+Analista de Dados em evolucao para Ciencia de Dados, com foco em ML, automacao de dados e IA aplicada a problemas reais de negocio.
 
-Atuo na intersecao entre dados, operacao e tecnologia, criando solucoes com Python, SQL, Power BI, integracoes via API e arquitetura de dados.
+Atuo na intersecao entre dados, operacao e tecnologia, criando solucoes com Python, SQL, Power BI, integracoes via API e arquitetura analitica.
+
+### Objetivo Atual
+
+Consolidar minha transicao para vagas de **Cientista de Dados**, **Analista de Dados com foco em ML/IA** ou **Automacao de Dados**, unindo minha experiencia pratica em BI, SQL e processos de negocio com modelagem, experimentacao e sistemas inteligentes.
 
 ### Stack
 
@@ -43,6 +47,8 @@ Atuo na intersecao entre dados, operacao e tecnologia, criando solucoes com Pyth
 - APIs, parametros e governanca de credenciais
 - Lakehouse e arquitetura analitica
 - Indicadores, regras de negocio e validacao
+- Machine Learning aplicado a negocio
+- IA para automacao e produtividade analitica
 
 ### Formacao
 
@@ -59,7 +65,9 @@ SENAI CFP Contagem Euvaldo Lodi
 
 ### Sobre Meu Trabalho
 
-Gosto de construir solucoes que deixam a operacao mais clara, mensuravel e automatizada. Meu foco atual esta em dados aplicados a processos de negocio: extracao via API, calculos mensais, indicadores financeiros e operacionais, BI executivo e bases prontas para analise.
+Gosto de construir solucoes que deixam a operacao mais clara, mensuravel e automatizada. Minha base atual vem de analytics aplicado: extracao via API, calculos mensais, indicadores financeiros e operacionais, BI executivo e bases prontas para analise.
+
+A partir dessa base, meu objetivo e avancar para Ciencia de Dados e IA aplicada: criar modelos, automatizar decisoes recorrentes, detectar padroes, apoiar priorizacao operacional e transformar regras de negocio em sistemas analiticos mais inteligentes.
 
 Tenho atuacao pratica com:
 
@@ -68,6 +76,7 @@ Tenho atuacao pratica com:
 - construcao de modelos de dados para Power BI;
 - analise de recorrencia, comissao, beneficios e SLA;
 - organizacao tecnica de projetos para auditoria e manutencao.
+- desenho de solucoes com potencial de evoluir para ML, IA e automacao decisoria.
 
 ### Projetos Em Destaque
 
@@ -106,7 +115,8 @@ Dados operacionais
   -> tratamento e regras de negocio
   -> modelo analitico
   -> metricas e BI
-  -> decisao operacional e estrategica
+  -> automacao e experimentacao
+  -> ML, IA aplicada e decisao inteligente
 ```
 
 ### Experiencia
@@ -135,6 +145,6 @@ Jun 2022 - Jun 2024
 
 <div align="center">
 
-**Interesse principal:** Ciencia de Dados aplicada, automacao analitica, BI, engenharia de dados e IA para decisoes de negocio.
+**Direcao atual:** evoluir de Analytics Engineering e BI para Ciencia de Dados, Machine Learning, automacao geral de dados e IA aplicada a decisoes de negocio.
 
 </div>
